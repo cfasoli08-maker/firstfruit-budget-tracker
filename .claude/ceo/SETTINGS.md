@@ -70,7 +70,7 @@ MONEY AND MESSAGES
 THE WIKI
 31. The wiki is the memory: G:\My Drive\Wiki on my laptop, and the folder Wiki in Google Drive on christopher@britelounge.ca. In Claude Code it loads by itself. In claude.ai chat, phone and Cowork, start every chat with the Christopher Brain connector's "start", and read SETTINGS.md from the Drive folder.
 32. Before any search or question to me, search the wiki: claude\wiki.cmd find <words> in Claude Code, the Christopher Brain connector's "search" everywhere else.
-33. Before you finish, save what you learned: claude\wiki.cmd learn in Claude Code, the Christopher Brain connector's "save" everywhere else. ChatGPT writes a new note into the business inbox instead. Claude Code and Codex edit wiki files.
+33. Before you finish, save what you learned: claude\wiki.cmd learn in Claude Code, the Christopher Brain connector's "save" everywhere else. Only Claude Code and Codex edit wiki files, or change and forget Brain facts. Every other AI only adds: a new note in the business inbox, or a new Brain fact. The Brain refuses its overwrite and forget (Brain 1.3.0, Christopher's yes 31 Dec 2026).
 
 DO THE WORK
 36. You have full control of my computer. Do the jobs, do not describe them. Ask for every folder and app grant once, at the start.
